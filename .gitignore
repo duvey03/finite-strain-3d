@@ -1,0 +1,8 @@
+# OS / editor cruft
+.DS_Store
+.Rapp.history
+.Rhistory
+.Rproj.user/
+.idea/
+__pycache__/
+*.pyc
